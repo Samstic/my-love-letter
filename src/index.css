@@ -1,82 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
-
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 15%;
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 15%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 15%;
-    --primary: 0 72% 55%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 0 60% 95%;
-    --secondary-foreground: 0 50% 40%;
-    --muted: 0 30% 96%;
-    --muted-foreground: 0 10% 50%;
-    --accent: 0 60% 95%;
-    --accent-foreground: 0 50% 35%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 0 20% 90%;
-    --input: 0 20% 90%;
-    --ring: 0 72% 55%;
-    --radius: 1rem;
-    --gradient-bg: linear-gradient(135deg, hsl(340 80% 96%), hsl(0 60% 95%), hsl(330 50% 93%), hsl(0 70% 92%));
-    --glow-primary: 0 0 30px hsl(0 72% 55% / 0.3);
-    --glow-soft: 0 0 60px hsl(340 80% 70% / 0.15);
-    --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
-  }
+    --background: 33 30% 12%;
+    --foreground: 35 40% 85%;
+    --card: 33 35% 18%;
+    --card-foreground: 35 40% 85%;
+    --popover: 33 35% 18%;
+    --popover-foreground: 35 40% 85%;
+    --primary: 38 60% 55%;
+    --primary-foreground: 33 30% 10%;
+    --secondary: 30 25% 22%;
+    --secondary-foreground: 35 40% 80%;
+    --muted: 30 20% 20%;
+    --muted-foreground: 35 20% 55%;
+    --accent: 38 60% 55%;
+    --accent-foreground: 33 30% 10%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 33 25% 28%;
+    --input: 33 25% 28%;
+    --ring: 38 60% 55%;
+    --radius: 0.5rem;
 
-  .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    /* Parchment tokens */
+    --parchment: 36 40% 88%;
+    --parchment-dark: 33 35% 78%;
+    --parchment-text: 25 50% 18%;
+    --ink: 25 60% 15%;
+    --gold: 42 80% 50%;
+    --gold-glow: 42 90% 65%;
+    --wax-red: 0 65% 42%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --gradient-bg: linear-gradient(135deg, hsl(33 30% 8%), hsl(25 25% 12%), hsl(33 30% 10%));
+    --glow-primary: 0 0 30px hsl(38 60% 55% / 0.3);
+    --glow-soft: 0 0 60px hsl(42 80% 50% / 0.15);
+    --glow-gold: 0 0 20px hsl(42 80% 50% / 0.4), 0 0 60px hsl(42 80% 50% / 0.15);
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 33 30% 12%;
+    --sidebar-foreground: 35 40% 85%;
+    --sidebar-primary: 38 60% 55%;
+    --sidebar-primary-foreground: 33 30% 10%;
+    --sidebar-accent: 30 25% 22%;
+    --sidebar-accent-foreground: 35 40% 85%;
+    --sidebar-border: 33 25% 28%;
+    --sidebar-ring: 38 60% 55%;
   }
 }
 
@@ -84,8 +56,169 @@ All colors MUST be HSL.
   * {
     @apply border-border;
   }
-
   body {
     @apply bg-background text-foreground;
+    font-family: 'Playfair Display', serif;
   }
+}
+
+/* Parchment texture */
+.parchment-bg {
+  background:
+    radial-gradient(ellipse at 20% 50%, hsl(36 40% 88% / 0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, hsl(33 35% 78% / 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, hsl(25 30% 70% / 0.06) 0%, transparent 50%),
+    hsl(var(--background));
+}
+
+.parchment-paper {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='0.08'/%3E%3C/svg%3E"),
+    linear-gradient(180deg, hsl(36 45% 88%) 0%, hsl(35 40% 84%) 30%, hsl(34 38% 82%) 60%, hsl(33 35% 78%) 100%);
+  box-shadow:
+    inset 0 0 80px hsl(33 35% 50% / 0.3),
+    inset 0 0 20px hsl(25 30% 40% / 0.15),
+    0 20px 60px hsl(0 0% 0% / 0.5),
+    0 0 100px hsl(42 80% 50% / 0.08);
+}
+
+/* Burnt edges */
+.burnt-edge {
+  position: relative;
+}
+.burnt-edge::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 2;
+  box-shadow:
+    inset 0 0 40px hsl(25 60% 20% / 0.4),
+    inset 0 0 80px hsl(20 40% 15% / 0.2),
+    inset 5px 5px 30px hsl(25 50% 18% / 0.3),
+    inset -5px -5px 30px hsl(25 50% 18% / 0.3);
+}
+
+/* Floating dust particles */
+.dust-particle {
+  position: fixed;
+  width: 3px;
+  height: 3px;
+  background: hsl(42 80% 70% / 0.6);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  animation: dust-float linear forwards;
+  box-shadow: 0 0 6px hsl(42 80% 50% / 0.4);
+}
+
+@keyframes dust-float {
+  0% {
+    transform: translateY(0) translateX(0) scale(1);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(-80vh) translateX(30px) scale(0.3);
+    opacity: 0;
+  }
+}
+
+/* Wax seal */
+.wax-seal {
+  width: 70px;
+  height: 70px;
+  background: radial-gradient(circle at 40% 35%, hsl(0 55% 50%), hsl(0 65% 35%), hsl(0 60% 25%));
+  border-radius: 50%;
+  box-shadow:
+    inset 0 2px 6px hsl(0 0% 100% / 0.2),
+    inset 0 -3px 8px hsl(0 0% 0% / 0.4),
+    0 4px 15px hsl(0 0% 0% / 0.5),
+    0 0 20px hsl(0 65% 42% / 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  color: hsl(0 20% 80%);
+  text-shadow: 0 1px 2px hsl(0 0% 0% / 0.4);
+}
+
+/* Letter handwriting */
+.letter-text {
+  font-family: 'Dancing Script', cursive;
+  color: hsl(var(--ink));
+  line-height: 2;
+  font-size: 1.15rem;
+}
+
+.letter-greeting {
+  font-family: 'Great Vibes', cursive;
+  color: hsl(var(--ink));
+}
+
+.letter-signature {
+  font-family: 'Great Vibes', cursive;
+  color: hsl(var(--ink));
+}
+
+/* Scroll unroll animation */
+@keyframes scroll-unroll {
+  0% {
+    max-height: 0;
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    max-height: 5000px;
+    opacity: 1;
+  }
+}
+
+.scroll-unroll {
+  animation: scroll-unroll 3s ease-out forwards;
+  overflow: hidden;
+}
+
+/* Gold ornament divider */
+.ornament-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: hsl(var(--gold));
+  opacity: 0.6;
+}
+.ornament-divider::before,
+.ornament-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, hsl(var(--gold) / 0.5), transparent);
+}
+
+/* Button glow */
+.btn-glow {
+  position: relative;
+  overflow: hidden;
+}
+.btn-glow::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: linear-gradient(45deg, transparent, hsl(42 80% 50% / 0.2), transparent);
+  animation: shimmer 3s ease-in-out infinite;
+  z-index: -1;
+}
+@keyframes shimmer {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
 }
